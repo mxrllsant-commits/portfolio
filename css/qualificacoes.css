@@ -1,0 +1,206 @@
+/* =========================================
+   QUALIFICAÇÕES — grade de cartões, chips e seções
+   ========================================= */
+
+.qualificacoes main {
+  width: min(100%, 1100px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------- Seções ---------- */
+.qual-section {
+  width: 100%;
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.qual-section-title {
+  font-family: 'Bodoni Moda SC', serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--fg);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---------- Grid de cartões (tamanho e espaçamento uniformes) ---------- */
+.qual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .qual-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .qual-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Cardões da página: altura sempre igual ao vizinho (stretch) */
+.qual-grid .skill-card {
+  height: 100%;
+}
+
+/* Seção com um único cartão (Formação): ocupa a largura toda da grade */
+.qual-grid .skill-card:only-child {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Cartões de entrada (trajetória / formação) ---------- */
+.qual-entry h3 {
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+}
+
+.qual-entry-role {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.85rem, 1.2vw, 0.95rem);
+  font-weight: 600;
+  color: var(--fg);
+  margin: 0.25rem 0 0;
+}
+
+.qual-entry-period {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.8rem, 1.1vw, 0.9rem);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+.qual-entry > p:last-child {
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+}
+
+/* ---------- Certificados ---------- */
+/*
+  A prévia do certificado tem 400x566 (~1:1,4) e ocuparia quase o dobro
+  da altura dos demais cards. Reduzida para 3/4, ela fica uniforme
+  com os cartões de texto ao lado, sem estourar nem cortar.
+*/
+.qual-grid-certs {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 900px) {
+  .qual-grid-certs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .qual-grid-certs {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+}
+
+.qual-cert {
+  text-align: center;
+}
+
+/* Prévia limitada a 180px de altura: nada é cortado e a imagem inteira aparece */
+.qual-cert-image .certificate-preview {
+  width: 100%;
+  max-width: 240px;
+  max-height: 180px;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  margin: 0 auto;
+}
+
+.qual-cert h3 {
+  margin-top: 0.25rem;
+}
+
+.qual-cert-meta {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.8rem, 1.1vw, 0.9rem);
+  font-weight: 500;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Card de texto centraliza o conteúdo verticalmente para
+   ficar alinhado com a prévia de imagem ao lado */
+.qual-cert-text {
+  justify-content: center;
+}
+
+.qual-cert-note {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.72rem, 1vw, 0.8rem);
+  font-style: italic;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- Estudando agora ---------- */
+.qual-studying-meta {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.85rem, 1.2vw, 0.95rem);
+  font-weight: 600;
+  color: var(--fg);
+  margin: 0.25rem 0 0;
+}
+
+.qual-studying-period {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.8rem, 1.1vw, 0.9rem);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- Chips de habilidades ---------- */
+.qual-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.qual-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.6rem 1.25rem;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
+  font-weight: 500;
+  color: var(--fg);
+  background: rgba(255, 255, 255, 0.20);
+  backdrop-filter: blur(8px) saturate(110%);
+  -webkit-backdrop-filter: blur(8px) saturate(110%);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.qual-chip:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.qual-chip-sub {
+  font-weight: 400;
+  color: var(--muted);
+}
