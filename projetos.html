@@ -22,12 +22,36 @@
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/projetos.css">
 </head>
 <body class="projetos">
     <main>
-        <h1>Meus projetos</h1>
-        <p>Estou preparando esta página para apresentar meus projetos. Em breve, novos trabalhos estarão disponíveis.</p>
-        <a class="page-link" href="index.html">Voltar ao portfólio</a>
+        <a href="index.html" class="back-link">Voltar ao portfólio</a>
+        <h1 class="page-title">Meus projetos</h1>
+
+        <section class="proj-section" aria-label="Projetos">
+            <h2 class="proj-section-title">Projetos</h2>
+            <div class="proj-grid">
+                <article class="skill-card proj-card">
+                    <h3>Portfólio pessoal</h3>
+                    <p class="proj-tech">HTML, CSS e JavaScript</p>
+                    <p>Site que reúne minha trajetória, qualificações e redes, publicado no GitHub Pages.</p>
+                    <a class="proj-link" href="https://github.com/mxrllsant-commits/portfolio" target="_blank" rel="noopener">Ver no GitHub</a>
+                </article>
+                <article class="skill-card proj-card">
+                    <h3>Jogo da ilha com IA</h3>
+                    <p class="proj-tech">JavaScript</p>
+                    <p>Jogo de sobrevivência em que um personagem aprende sozinho, por recompensa, a derrubar e quebrar coco. Projeto de estudo de inteligência artificial.</p>
+                </article>
+                <article class="skill-card proj-card">
+                    <h3>Cardápio digital</h3>
+                    <p class="proj-tech">HTML, CSS e JavaScript</p>
+                    <p>Cardápio web com pedidos pelo iFood, feito para a Sorveteria Chega Mais.</p>
+                </article>
+            </div>
+        </section>
+
+        <a class="back-link" href="index.html">Voltar ao portfólio</a>
     </main>
     <script src="js/smooth-scroll.js" defer></script>
 </body>
