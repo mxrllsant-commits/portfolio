@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mim — Marllon Nascimento</title>
+
+    <!-- Preconnect para Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fontes críticas (títulos, body) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@500&family=DM+Sans:wght@400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@500&family=DM+Sans:wght@400&display=swap" media="print" onload="this.media='all'">
+
+    <!-- Fontes não-críticas -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Playfair+Display:wght@400&family=Redaction:wght@400&family=Libertinus+Serif+Display:wght@400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Playfair+Display:wght@400&family=Redaction:wght@400&family=Libertinus+Serif+Display:wght@400&display=swap" media="print" onload="this.media='all'">
+
+    <!-- CSS local -->
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/sobre-mim.css">
+</head>
+<body class="sobre-mim about-page">
+    <!-- SECTION 1: Header -->
+    <section class="section about-header">
+        <div class="section-inner">
+            <div class="about-header-content">
+                <a class="about-back-link" href="index.html" aria-label="Voltar ao portfólio">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                    Voltar
+                </a>
+                <h1 class="about-title">Sobre mim</h1>
+                <p class="about-subtitle">Duas perspectivas que contam quem sou e como cheguei até aqui</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Split Cards -->
+    <section class="section about-split-section">
+        <div class="section-inner">
+            <div class="about-split-grid">
+                <!-- Card 1: História de vida -->
+                <article class="about-card">
+                    <div class="about-card-content">
+                        <span class="about-card-label">Pessoal</span>
+                        <h2 class="about-card-title">Minha história de vida</h2>
+                        <p class="about-card-text">Nasci e cresci observando o mundo com curiosidade. Desde cedo aprendi que a vida não vem com manual de instruções — a gente vai escrevendo o próprio caminho entre erros, acertos e muitas descobertas. Sou daqueles que valorizam as pequenas coisas: uma boa conversa, um pôr do sol, o cheiro de café pela manhã. A família e os amigos são minha base, meu porto seguro. Acredito que a gente se faz na relação com o outro, nos encontros e desencontros que a vida proporciona.</p>
+                        <a class="about-card-link" href="minha-historia.html" aria-label="Ler minha história completa">
+                            Saber mais
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 2: Trajetória de trabalho -->
+                <article class="about-card">
+                    <div class="about-card-content">
+                        <span class="about-card-label">Profissional</span>
+                        <h2 class="about-card-title">Minha trajetória de trabalho</h2>
+                        <p class="about-card-text">Minha carreira é feita de passos dados com intenção. Passei por diferentes áreas — gestão, administração, tecnologia e projetos criativos — e em cada uma delas levei a mesma vontade de entender o todo, organizar o caos e entregar resultado. Gosto de estar no meio do processo, com as mãos na massa, conectando pontos que parecem distantes. Hoje, uno experiência prática e visão estratégica para construir soluções que façam sentido para quem usa e para quem faz.</p>
+                        <a class="about-card-link" href="qualificacoes.html" aria-label="Ver meu perfil profissional">
+                            Ver perfil
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/smooth-scroll.js" defer></script>
+</body>
+</html>

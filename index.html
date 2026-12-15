@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marllon Nascimento — Portfólio</title>
+
+    <!-- Preconnect para Google Fonts - inicia DNS/TCP/TLS early -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Preload das fontes críticas usadas no hero (acima da dobra) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@500&family=Bodoni+Moda:ital,wght@1,400&family=DM+Sans:wght@400&family=Libertinus+Serif+Display:wght@400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@500&family=Bodoni+Moda:ital,wght@1,400&family=DM+Sans:wght@400&family=Libertinus+Serif+Display:wght@400&display=swap" media="print" onload="this.media='all'">
+
+    <!-- Demais fontes (não-críticas) carregam assincronamente -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Playfair+Display:wght@400&family=Redaction:wght@400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Playfair+Display:wght@400&family=Redaction:wght@400&display=swap" media="print" onload="this.media='all'">
+
+    <!-- CSS local -->
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/uiverse-card.css">
+    <link rel="stylesheet" href="css/neumorphic-card.css">
+
+    <!-- Preload da imagem hero (acima da dobra) - WebP -->
+    <link rel="preload" as="image" href="assets/images/foto-perfil.webp" type="image/webp">
+</head>
+<body>
+    <main class="hero">
+        <!-- Seção 1: Nome e Título à esquerda | Imagem à direita -->
+        <section class="hero-section hero-section-1" aria-labelledby="hero-name">
+            <div class="hero-section-inner hero-section-1-inner">
+                <div class="hero-text-block">
+                    <div class="hero-greeting-name-row">
+                      <div class="hero-name" id="hero-name">Marllon Nascimento</div>
+                      <p class="hero-greeting">Olá, eu sou</p>
+                    </div>
+                    <div class="hero-middle-row">
+                        <p class="hero-greeting hero-greeting-middle">E esse é meu</p>
+                        <div class="hero-title-row">
+                            <div class="neumorphic-card" style="max-width: fit-content; padding: clamp(0.75rem, 1.5vw, 1.5rem) clamp(1.5rem, 3vw, 2.5rem);">
+                                <h1 class="hero-title">Portfólio</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="hero-role" id="hero-role">Suporte de TI e desenvolvimento web</p>
+                    <p class="hero-role-sub">JavaScript, HTML e CSS · Estudando Node.js · Operações, estoque e administração · Macaé/RJ</p>
+                    <div class="hero-social-row" aria-label="Redes sociais">
+                        <a class="hero-link" href="https://www.linkedin.com/in/marllon-nascimento" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a class="hero-link" href="https://github.com/mxrllsant-commits" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="hero-link" href="https://www.instagram.com/mxrllsant" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                    <div class="neumorphic-card">
+                        <p class="hero-description">Tenho um lado bem mão na massa e observador. Gosto de pegar algo solto ou confuso e ir organizando até fazer sentido, mas também adoro experimentar coisas novas — seja no mundo digital, montando ou ajustando algo físico, ou explorando ideias criativas. Sou daqueles que gostam de aprender fazendo, curtir bons momentos e manter o que importa por perto e ir descobrindo caminhos novos no meu ritmo.</p>
+                    </div>
+                </div>
+                <div class="hero-portrait-col">
+                    <picture>
+                        <source srcset="assets/images/foto-perfil.webp" type="image/webp">
+                        <img class="hero-portrait" src="assets/images/foto-perfil.webp" alt="Retrato de Marllon Nascimento" fetchpriority="high" decoding="async" width="520" height="696">
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Links e Card "veja meus cursos" -->
+        <section class="hero-section hero-section-2" aria-labelledby="hero-description-title">
+            <div class="hero-section-inner" style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 4vw, 4rem); align-items: center; width: 100%; max-width: 1300px;">
+                <div style="display: flex; flex-direction: column; gap: 2rem; align-items: flex-start; text-align: left; width: 100%;">
+                    <h2 id="hero-description-title" style="font-family: 'Bodoni Moda SC', serif; font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 500; color: var(--fg); margin: 0;">Navegação do Portfólio</h2>
+                    <nav class="hero-actions" aria-label="Navegação do portfólio" style="display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; width: 100%;">
+                        <a class="hero-link" href="qualificacoes.html">veja meu perfil profissional</a>
+                        <a class="hero-link" href="redes-sociais.html">encontre minhas redes sociais</a>
+                        <a class="hero-link" href="minha-historia.html">minha visão pessoal</a>
+                        <a class="hero-link" href="objetivos.html">Objetivos e próximos passos</a>
+                    </nav>
+                </div>
+
+                <div class="courses-card-wrapper" style="width: 100%; display: flex; justify-content: center;">
+                    <!-- Blue Wombat Card (Inspirado no Uiverse / KokonutUI) -->
+                    <div class="uiverse-card glass-card" style="position: relative; width: 100%; max-width: 380px; min-height: 280px; padding: 2rem; border-radius: 20px; background: rgba(255, 255, 255, 0.25); backdrop-filter: blur(16px); display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.06); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);">
+                        <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(23,23,25,0.08) 0%, transparent 70%); border-radius: 50%; pointer-events: none;"></div>
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem; z-index: 2;">
+                            <span style="font-family: 'DM Sans', sans-serif; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted);">Capacitação & Aprendizado</span>
+                            <h3 style="font-family: 'Bodoni Moda SC', serif; font-size: clamp(1.4rem, 2vw, 1.75rem); font-weight: 500; color: var(--fg); margin: 0; line-height: 1.2;">veja meus cursos</h3>
+                        </div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; z-index: 2; margin-top: 1rem;">
+                            <div style="display: flex; gap: -8px; align-items: center;">
+                                <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--border); border: 2px solid var(--bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--muted); font-weight: 600;">📚</div>
+                                <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--border-strong); border: 2px solid var(--bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--fg); font-weight: 600; margin-left: -12px;">🎓</div>
+                                <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--fg); border: 2px solid var(--bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--bg); font-weight: 600; margin-left: -12px;">✨</div>
+                            </div>
+                            <a href="qualificacoes.html" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.25rem; background: var(--fg); color: var(--bg); border-radius: 9999px; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 500; text-decoration: none; transition: transform 0.2s ease, opacity 0.2s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                                Explorar <span style="font-size: 1.1rem;">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Interesses -->
+        <section class="hero-section hero-section-3" aria-labelledby="hero-interests-title">
+            <div class="hero-section-inner" style="display: grid; grid-template-columns: 1fr; gap: clamp(2rem, 4vw, 4rem); align-items: center; width: 100%; max-width: 1300px;">
+                <section class="hero-interests" aria-labelledby="hero-interests-title" style="text-align: left; width: 100%;">
+                    <h2 id="hero-interests-title" style="margin-bottom: 1rem;">Além do trabalho</h2>
+                    <article class="hero-interests-card glass-card" style="padding: 1.5rem;">
+                        <ul style="list-style-type: none; display: flex; flex-direction: column; gap: 0.75rem;">
+                            <li><strong>Tecnologia:</strong> interesse em computadores, inteligência artificial, programação e novas ferramentas.</li>
+                            <li><strong>Criatividade:</strong> design visual, edição de imagens, vídeos e construção de experiências digitais.</li>
+                            <li><strong>Conhecimento:</strong> curiosidade por aprender, pesquisar, experimentar e compreender como as coisas funcionam.</li>
+                            <li><strong>Projetos autorais:</strong> satisfação em organizar ideias e transformá-las em algo concreto.</li>
+                        </ul>
+                    </article>
+                </section>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
