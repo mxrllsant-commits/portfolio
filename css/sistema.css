@@ -1,7 +1,4 @@
-/* =========================================
-   SISTEMA — Nova base visual
-   Fonte: Inter | Fundo branco | Texto grafite
-   ========================================= */
+/* Sistema visual */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
@@ -15,7 +12,7 @@
   --sistema-cinza-600: #44484f;
   --sistema-borda: 1px solid #c2c6cd;
   --sistema-borda-color: #c2c6cd;
-  /* Acento discreto (remover apenas esta variável e as referências para desligar o azul) */
+  /* Acento opcional */
   --sistema-destaque: #1e3a8a;
 
   /* Tipografia */
@@ -44,9 +41,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   font-family: var(--sistema-fonte);
 }
 
-/* =========================================
-   BOTÕES PÍLULA
-   ========================================= */
+/* Botões */
 
 .sistema-btn {
   display: inline-flex;
@@ -103,9 +98,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   outline-offset: 2px;
 }
 
-/* =========================================
-   CARTÃO PADRÃO
-   ========================================= */
+/* Cartão */
 
 .sistema-card {
   background-color: var(--sistema-bg);
@@ -135,9 +128,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   margin: 0;
 }
 
-/* =========================================
-   ABERTURA (HERO) NOVA
-   ========================================= */
+/* Hero */
 
 .sistema-hero {
   padding-block: clamp(3rem, 8vh, 5rem);
@@ -220,11 +211,9 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   }
 }
 
-/* =========================================
-   SOBRE
-   ========================================= */
+/* Nav e sobre */
 
-/* Menu fixo: mesmo contêiner do conteúdo — mesma largura máxima e margem interna das seções, sem respiro lateral próprio */
+/* Menu fixo, mesmo contêiner das seções */
 .site-nav {
   max-width: 1100px;
   margin-inline: auto;
@@ -234,8 +223,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   border-bottom: none;
 }
 
-/* Sem respiro lateral nas seções: o alinhamento vem do contêiner interno
-   (max-width 1100px + padding-inline), idêntico ao do cabeçalho */
+/* Sem respiro lateral nas seções */
 .sistema-hero,
 .sistema-sobre,
 .sistema-projetos,
@@ -244,7 +232,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   padding-inline: 0;
 }
 
-/* Mobile: nav em duas linhas, mesmo respiro do contêiner interno */
+/* Mobile: nav em duas linhas */
 @media (max-width: 700px) {
   .site-nav {
     padding-block: 0.6rem;
@@ -326,9 +314,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   gap: 1rem;
 }
 
-/* =========================================
-   PROJETOS
-   ========================================= */
+/* Projetos */
 
 .sistema-projetos {
   padding-block: clamp(2.5rem, 6vh, 4rem);
@@ -454,9 +440,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   text-decoration: underline;
 }
 
-/* =========================================
-   CONTATO
-   ========================================= */
+/* Contato */
 
 .sistema-contato {
   padding-block: clamp(2.5rem, 6vh, 4rem);
@@ -489,11 +473,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   scroll-margin-top: calc(var(--nav-h) + 1rem);
 }
 
-/* =========================================
-   RODAPÉ NO SISTEMA VISUAL
-   Branco, grafite, links alinhados; evita
-   repetir destaque do hero
-   ========================================= */
+/* Rodapé */
 
 .site-footer {
   display: flex;
