@@ -565,7 +565,6 @@ details[open] > summary {
   flex-direction: column;
   gap: clamp(2rem, 4vw, 3rem);
   width: 100%;
-  max-width: 700px;
   margin: 0 auto;
   text-align: left;
 }
