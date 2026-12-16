@@ -168,10 +168,10 @@
   margin: 0;
 }
 
-/* Card de texto centraliza o conteúdo verticalmente para
-   ficar alinhado com a prévia de imagem ao lado */
+/* Títulos dos 3 cartões na mesma altura: conteúdo no topo, sem
+   espaço vertical sobrando nos cartões de texto */
 .qual-cert-text {
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .qual-cert-note {
