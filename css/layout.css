@@ -486,6 +486,7 @@ main:not(.hero) {
 
   .hero-greeting-name-row .hero-greeting {
     flex: none;
+    align-self: center;
   }
 
   .hero-name {
@@ -522,6 +523,7 @@ main:not(.hero) {
     text-align: center;
     margin: clamp(0.75rem, 1.5vh, 1rem) 0;
     margin-left: 0;
+    align-self: center;
   }
 
   .hero-title {
