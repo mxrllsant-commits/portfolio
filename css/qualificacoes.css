@@ -83,12 +83,17 @@
   height: 100%;
 }
 
-/* Trajetória: cartões na altura natural do conteúdo, sem vazio embaixo */
-.qual-section:has(#sec-trajetoria) .qual-grid {
+/* Trajetória, Estudando agora e Habilidades: cartões na altura natural do
+   conteúdo, sem vazio embaixo */
+.qual-section:has(#sec-trajetoria) .qual-grid,
+.qual-section:has(#sec-estudando) .qual-grid,
+.qual-section:has(#sec-habilidades) .qual-grid {
   align-items: start;
 }
 
-.qual-section:has(#sec-trajetoria) .skill-card {
+.qual-section:has(#sec-trajetoria) .skill-card,
+.qual-section:has(#sec-estudando) .skill-card,
+.qual-section:has(#sec-habilidades) .skill-card {
   height: auto;
 }
 
