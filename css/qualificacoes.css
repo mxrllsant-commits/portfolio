@@ -88,6 +88,11 @@
   grid-column: 1 / -1;
 }
 
+/* Formação: estica a seção à largura do main (sem vazio à direita) */
+.qual-section:has(#sec-formacao) {
+  align-self: stretch;
+}
+
 /* ---------- Cartões de entrada (trajetória / formação) ---------- */
 .qual-entry h3 {
   font-size: clamp(1.1rem, 1.6vw, 1.3rem);
