@@ -29,6 +29,12 @@
   margin-bottom: 1.5rem;
 }
 
+/* Título menor na página de objetivos, com pouco espaço até os cartões */
+.objetivos .page-title {
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  margin-bottom: 1rem;
+}
+
 /* ---------- Seções ---------- */
 .qual-section {
   width: 100%;
