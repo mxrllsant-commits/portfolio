@@ -2,6 +2,61 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Links sem sublinhado por padrão */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Foco visível global */
+:focus-visible {
+  outline: 2px solid var(--sistema-texto);
+  outline-offset: 4px;
+}
+
+/* Seleção */
+::selection {
+  background: var(--sistema-texto);
+  color: var(--sistema-bg);
+}
+
+/* Scrollbar sutil */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--sistema-borda-color) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--sistema-borda-color);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--sistema-borda-color);
+  opacity: 0.4;
+}
+
 :root {
   /* Cores */
   --sistema-bg: #ffffff;
@@ -14,6 +69,9 @@
   --sistema-borda-color: #c2c6cd;
   /* Acento opcional */
   --sistema-destaque: #1e3a8a;
+  /* Legado: base.css removido */
+  --border: rgba(23, 23, 25, 0.10);
+  --card-bg: rgba(255, 255, 255, 0.72);
 
   /* Tipografia */
   --sistema-fonte: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
