@@ -41,7 +41,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: clamp(1rem, 2vw, 1.5rem);
-  align-items: stretch;
+  align-items: start;
 }
 
 @media (max-width: 900px) {
@@ -56,9 +56,23 @@
   }
 }
 
-/* Cartões com altura igual à do vizinho */
+/* Cartões na altura natural do conteúdo, sem vazio embaixo */
 .proj-grid .skill-card {
-  height: 100%;
+  height: auto;
+}
+
+/* Título e texto alinhados à esquerda nos cartões
+   (vence o .projetos main p { text-align: center } de components.css) */
+.proj-grid .proj-card,
+.proj-grid .proj-card h3,
+.proj-grid .proj-card p {
+  text-align: left;
+}
+
+/* Sem vazio extra embaixo do texto: o .projetos main p de
+   components.css deixa margin-bottom de 2rem dentro dos cartões */
+.proj-grid .proj-card p:last-of-type {
+  margin-bottom: 0;
 }
 
 /* ---------- Conteúdo dos cartões ---------- */
