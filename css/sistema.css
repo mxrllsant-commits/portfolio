@@ -1,0 +1,335 @@
+/* =========================================
+   SISTEMA — Nova base visual
+   Fonte: Inter | Fundo branco | Texto grafite
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Cores */
+  --sistema-bg: #ffffff;
+  --sistema-texto: #2f3238; /* grafite */
+  --sistema-cinza-100: #f4f5f7;
+  --sistema-cinza-200: #e4e6ea;
+  --sistema-cinza-400: #9ba0a8;
+  --sistema-cinza-600: #5c6169;
+  --sistema-borda: 1px solid #d9dbe0;
+  --sistema-borda-color: #d9dbe0;
+
+  /* Tipografia */
+  --sistema-fonte: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Sombras e raios */
+  --sistema-raio: 12px;
+  --sistema-sombra: 0 6px 20px rgba(47, 50, 56, 0.08);
+}
+
+/* Base */
+body {
+  background-color: var(--sistema-bg);
+  color: var(--sistema-texto);
+  font-family: var(--sistema-fonte);
+  line-height: 1.6;
+}
+
+*,
+*::before,
+*::after {
+  font-family: var(--sistema-fonte);
+}
+
+h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
+  font-family: var(--sistema-fonte);
+}
+
+/* =========================================
+   BOTÕES PÍLULA
+   ========================================= */
+
+.sistema-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--sistema-fonte);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1;
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Primário: grafite sólido */
+.sistema-btn--primario {
+  background-color: var(--sistema-texto);
+  color: var(--sistema-bg);
+}
+
+.sistema-btn--primario:hover {
+  background-color: #1f2125;
+  box-shadow: var(--sistema-sombra);
+}
+
+.sistema-btn--primario:active {
+  transform: translateY(1px);
+}
+
+/* Secundário: contorno */
+.sistema-btn--secundario {
+  background-color: transparent;
+  color: var(--sistema-texto);
+  border: var(--sistema-borda);
+}
+
+.sistema-btn--secundario:hover {
+  background-color: var(--sistema-cinza-100);
+  box-shadow: var(--sistema-sombra);
+}
+
+.sistema-btn--secundario:active {
+  transform: translateY(1px);
+}
+
+.sistema-btn:focus-visible {
+  outline: 2px solid var(--sistema-cinza-600);
+  outline-offset: 2px;
+}
+
+/* =========================================
+   CARTÃO PADRÃO
+   ========================================= */
+
+.sistema-card {
+  background-color: var(--sistema-bg);
+  border: var(--sistema-borda);
+  border-radius: var(--sistema-raio);
+  padding: 20px;
+  box-shadow: none;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.sistema-card:hover {
+  box-shadow: var(--sistema-sombra);
+}
+
+/* Cabeçalho e texto dentro do cartão */
+.sistema-card__titulo {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0 0 8px;
+}
+
+.sistema-card__texto {
+  color: var(--sistema-cinza-600);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* =========================================
+   ABERTURA (HERO) NOVA
+   ========================================= */
+
+.sistema-hero {
+  padding-block: clamp(3rem, 8vh, 5rem);
+}
+
+.sistema-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.sistema-hero-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.sistema-hero-nome {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.sistema-hero-cargo {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--sistema-cinza-600);
+  margin: 0;
+}
+
+.sistema-hero-frase {
+  font-size: 1.05rem;
+  color: var(--sistema-cinza-600);
+  margin: 0;
+  max-width: 40ch;
+}
+
+.sistema-hero-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.sistema-hero-foto {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 520 / 696;
+  object-fit: cover;
+  border-radius: var(--sistema-raio);
+  border: var(--sistema-borda);
+  justify-self: end;
+}
+
+@media (max-width: 720px) {
+  .sistema-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .sistema-hero-foto {
+    justify-self: center;
+    order: -1;
+  }
+}
+
+/* =========================================
+   SOBRE
+   ========================================= */
+
+.sistema-sobre {
+  padding-block: clamp(2.5rem, 6vh, 4rem);
+}
+
+.sistema-sobre-inner {
+  display: grid;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+.sistema-sobre-titulo {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  margin: 0;
+}
+
+.sistema-sobre-texto {
+  color: var(--sistema-cinza-600);
+  font-size: 1.05rem;
+  max-width: 70ch;
+  margin: 0;
+}
+
+.sistema-sobre-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+/* =========================================
+   PROJETOS
+   ========================================= */
+
+.sistema-projetos {
+  padding-block: clamp(2.5rem, 6vh, 4rem);
+}
+
+.sistema-projetos-cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.sistema-projetos-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.sistema-projeto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sistema-projeto-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 96px;
+  border-radius: calc(var(--sistema-raio) - 4px);
+  border: var(--sistema-borda);
+  background-color: var(--sistema-cinza-100);
+  font-size: 2.25rem;
+}
+
+.sistema-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sistema-tags li {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--sistema-cinza-600);
+  background-color: var(--sistema-cinza-100);
+  border: var(--sistema-borda);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.sistema-projeto-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--sistema-texto);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.sistema-projeto-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   CONTATO
+   ========================================= */
+
+.sistema-contato {
+  padding-block: clamp(2.5rem, 6vh, 4rem);
+}
+
+.sistema-contato-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: flex-start;
+  max-width: 700px;
+}
+
+/* Âncoras do menu de topo: compensa a altura da nav fixa */
+#sobre,
+#projetos,
+#qualificacoes,
+#contato {
+  scroll-margin-top: calc(var(--nav-h) + 1rem);
+}

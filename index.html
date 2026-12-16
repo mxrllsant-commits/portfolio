@@ -26,113 +26,150 @@
     <link rel="stylesheet" href="css/neumorphic-card.css">
     <link rel="stylesheet" href="css/nav.css">
 <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/sistema.css">
 
     <!-- Preload da imagem hero (acima da dobra) - WebP -->
     <link rel="preload" as="image" href="assets/images/foto-perfil.webp" type="image/webp">
 </head>
 <body>
     <header class="site-nav" aria-label="Navegação principal">
-        <span class="site-nav-brand">Marllon Nascimento</span>
-        <nav class="site-nav-links" aria-label="Links das páginas">
-            <a href="index.html">Início</a>
-            <a href="qualificacoes.html">Qualificações</a>
-            <a href="projetos.html">Projetos</a>
-            <a href="objetivos.html">Objetivos</a>
-            <a href="minha-historia.html">Visão</a>
-            <a href="redes-sociais.html">Redes sociais</a>
+        <a class="site-nav-brand" href="#topo">Marllon Nascimento</a>
+        <nav class="site-nav-links" aria-label="Links das seções">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#qualificacoes">Qualificações</a>
+            <a href="#contato">Contato</a>
         </nav>
     </header>
 
     <main class="hero">
-        <!-- Seção 1: Nome e Título à esquerda | Imagem à direita -->
-        <section class="hero-section hero-section-1" aria-labelledby="hero-name">
-            <div class="hero-section-inner hero-section-1-inner">
-                <div class="hero-text-block">
-                    <div class="hero-greeting-name-row">
-                      <div class="hero-name" id="hero-name">Marllon Nascimento</div>
-                      <p class="hero-greeting">Olá, eu sou</p>
-                    </div>
-                    <div class="hero-middle-row">
-                        <p class="hero-greeting hero-greeting-middle">E esse é meu</p>
-                        <div class="hero-title-row">
-                            <div class="neumorphic-card" style="max-width: fit-content; padding: clamp(0.75rem, 1.5vw, 1.5rem) clamp(1.5rem, 3vw, 2.5rem);">
-                                <h1 class="hero-title">Portfólio</h1>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="hero-role" id="hero-role">Suporte de TI e desenvolvimento web</p>
-                    <p class="hero-role-sub">JavaScript, HTML e CSS · Estudando Node.js · Operações, estoque e administração · Macaé/RJ</p>
-                    <div class="hero-social-row" aria-label="Redes sociais">
-                        <a class="hero-link" href="https://www.linkedin.com/in/marllon-nascimento" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <a class="hero-link" href="https://github.com/mxrllsant-commits" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a class="hero-link" href="https://www.instagram.com/mxrllsant" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    </div>
-                    <div class="neumorphic-card">
-                        <p class="hero-description">Tenho um lado bem mão na massa e observador. Gosto de pegar algo solto ou confuso e ir organizando até fazer sentido, mas também adoro experimentar coisas novas — seja no mundo digital, montando ou ajustando algo físico, ou explorando ideias criativas. Sou daqueles que gostam de aprender fazendo, curtir bons momentos e manter o que importa por perto e ir descobrindo caminhos novos no meu ritmo.</p>
+        <!-- Seção 1: Abertura nova (sistema visual) -->
+        <section class="hero-section sistema-hero" id="topo" aria-labelledby="hero-name">
+            <div class="sistema-hero-inner">
+                <div class="sistema-hero-texto">
+                    <h1 class="sistema-hero-nome" id="hero-name">Marllon Nascimento</h1>
+                    <p class="sistema-hero-cargo">Suporte de TI e desenvolvimento web</p>
+                    <p class="sistema-hero-frase">Organizo ideias soltas até virarem soluções simples de usar.</p>
+                    <div class="sistema-hero-botoes">
+                        <a class="sistema-btn sistema-btn--primario" href="projetos.html">Ver projetos</a>
+                        <a class="sistema-btn sistema-btn--secundario" href="https://www.linkedin.com/in/marllon-nascimento" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                 </div>
-                <div class="hero-portrait-col">
-                    <picture>
-                        <source srcset="assets/images/foto-perfil.webp" type="image/webp">
-                        <img class="hero-portrait" src="assets/images/foto-perfil.webp" alt="Retrato de Marllon Nascimento" fetchpriority="high" decoding="async" width="520" height="696">
-                    </picture>
+                <img class="sistema-hero-foto" src="assets/images/foto-perfil.webp" alt="Retrato de Marllon Nascimento" width="520" height="696">
+            </div>
+        </section>
+
+        <!-- Seção: Sobre -->
+        <section class="hero-section sistema-sobre" id="sobre" aria-labelledby="sobre-title">
+            <div class="sistema-sobre-inner">
+                <h2 id="sobre-title" class="sistema-sobre-titulo">Sobre</h2>
+                <p class="sistema-sobre-texto">Comecei em 2019 no estoque e na logística, passei pelo atendimento ao cliente e pela liderança de operações e, hoje, estou me formando em desenvolvimento web me preparando para atuar no suporte de TI — unindo a experiência prática que construí com a programação que estudo.</p>
+                <div class="sistema-sobre-grade">
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Suporte de TI</h3>
+                        <p class="sistema-card__texto">Objetivo: entrar em suporte de TI em Macaé/RJ até 2027, unindo atendimento e experiência em operações com as ferramentas que estou estudando.</p>
+                    </article>
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Desenvolvimento web</h3>
+                        <p class="sistema-card__texto">HTML, CSS e JavaScript; curso de Node.js e APIs em andamento, com projetos de estudo publicados no GitHub.</p>
+                    </article>
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Sistemas e automação</h3>
+                        <p class="sistema-card__texto">Interesse em automatizar processos do dia a dia com programação e inteligência artificial, aplicando o que estudo em projetos próprios.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Seção 2: Links e Card "veja meus cursos" -->
-        <section class="hero-section hero-section-2" aria-labelledby="hero-description-title" style="min-height: auto; padding-block: clamp(2.5rem, 5vh, 4rem);">
-            <div class="hero-section-inner" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; width: 100%; max-width: 1300px;">
-                <div style="display: flex; flex-direction: column; gap: 2rem; align-items: flex-start; text-align: left; width: 100%;">
-                    <h2 id="hero-description-title" style="font-family: 'Bodoni Moda SC', serif; font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 500; color: var(--fg); margin: 0;">Navegação do Portfólio</h2>
-                    <nav class="hero-actions" aria-label="Navegação do portfólio" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; width: 100%;">
-                        <a class="hero-link" href="qualificacoes.html">Qualificações</a>
-                        <a class="hero-link" href="redes-sociais.html">Redes sociais</a>
-                        <a class="hero-link" href="minha-historia.html">Visão</a>
-                        <a class="hero-link" href="objetivos.html">Objetivos</a>
-                        <a class="hero-link" href="projetos.html">Projetos</a>
-                    </nav>
+        <!-- Seção: Projetos -->
+        <section class="hero-section sistema-projetos" id="projetos" aria-labelledby="projetos-title">
+            <div class="sistema-sobre-inner sistema-projetos-inner">
+                <div class="sistema-projetos-cabecalho">
+                    <h2 id="projetos-title" class="sistema-sobre-titulo">Projetos</h2>
+                    <a class="sistema-btn sistema-btn--secundario" href="projetos.html">Ver página de projetos</a>
                 </div>
-
-                <div class="courses-card-wrapper" style="width: 100%; display: flex; justify-content: center;">
-                    <!-- Blue Wombat Card (Inspirado no Uiverse / KokonutUI) -->
-                    <div class="uiverse-card glass-card" style="position: relative; width: 100%; max-width: 380px; box-sizing: border-box; padding: 2rem; border-radius: 20px; background: rgba(255, 255, 255, 0.25); backdrop-filter: blur(16px); display: flex; flex-direction: column; justify-content: flex-start; gap: 1.5rem; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.06); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);">
-                        <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(23,23,25,0.08) 0%, transparent 70%); border-radius: 50%; pointer-events: none;"></div>
-                        <div style="display: flex; flex-direction: column; gap: 0.5rem; z-index: 2;">
-                            <span style="font-family: 'DM Sans', sans-serif; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted);">Capacitação & Aprendizado</span>
-                            <h3 style="font-family: 'Bodoni Moda SC', serif; font-size: clamp(1.4rem, 2vw, 1.75rem); font-weight: 500; color: var(--fg); margin: 0; line-height: 1.2;">veja meus cursos</h3>
-                        </div>
-                        <div style="display: flex; align-items: center; justify-content: space-between; z-index: 2; margin-top: 1rem;">
-                            <div style="display: flex; gap: -8px; align-items: center;">
-                                <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--border); border: 2px solid var(--bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--muted); font-weight: 600;">📚</div>
-                                <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--border-strong); border: 2px solid var(--bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--fg); font-weight: 600; margin-left: -12px;">🎓</div>
-                                <div style="width: 38px; height: 38px; border-radius: 50%; background: var(--fg); border: 2px solid var(--bg); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--bg); font-weight: 600; margin-left: -12px;">✨</div>
-                            </div>
-                            <a href="qualificacoes.html" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.25rem; background: var(--fg); color: var(--bg); border-radius: 9999px; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 500; text-decoration: none; transition: transform 0.2s ease, opacity 0.2s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
-                                Explorar <span style="font-size: 1.1rem;">→</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção 3: Interesses -->
-        <section class="hero-section hero-section-3" aria-labelledby="hero-interests-title">
-            <div class="hero-section-inner" style="display: grid; grid-template-columns: 1fr; gap: clamp(2rem, 4vw, 4rem); align-items: center; width: 100%; max-width: 1300px;">
-                <section class="hero-interests" aria-labelledby="hero-interests-title" style="text-align: left; width: 100%; max-width: none;">
-                    <h2 id="hero-interests-title" style="margin-bottom: 1rem; font-size: clamp(1.5rem, 2.5vw, 2rem);">Além do trabalho</h2>
-                    <article class="hero-interests-card glass-card" style="padding: 1.5rem;">
-                        <ul style="list-style-type: none; display: flex; flex-direction: column; gap: 0.75rem;">
-                            <li><strong>Tecnologia:</strong> interesse em computadores, inteligência artificial, programação e novas ferramentas.</li>
-                            <li><strong>Criatividade:</strong> design visual, edição de imagens, vídeos e construção de experiências digitais.</li>
-                            <li><strong>Conhecimento:</strong> curiosidade por aprender, pesquisar, experimentar e compreender como as coisas funcionam.</li>
-                            <li><strong>Projetos autorais:</strong> satisfação em organizar ideias e transformá-las em algo concreto.</li>
+                <div class="sistema-projetos-grade">
+                    <article class="sistema-card sistema-projeto">
+                        <div class="sistema-projeto-visual" aria-hidden="true">🖥️</div>
+                        <h3 class="sistema-card__titulo">Portfólio pessoal</h3>
+                        <p class="sistema-card__texto">Site que reúne minha trajetória, qualificações e redes, publicado no GitHub Pages.</p>
+                        <ul class="sistema-tags" aria-label="Tecnologias">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <a class="sistema-projeto-link" href="https://github.com/mxrllsant-commits/portfolio" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                    </article>
+                    <article class="sistema-card sistema-projeto">
+                        <div class="sistema-projeto-visual" aria-hidden="true">🏝️</div>
+                        <h3 class="sistema-card__titulo">Jogo da ilha com IA</h3>
+                        <p class="sistema-card__texto">Jogo de sobrevivência em que um personagem aprende sozinho, por recompensa, a derrubar e quebrar coco.</p>
+                        <ul class="sistema-tags" aria-label="Tecnologias">
+                            <li>JavaScript</li>
                         </ul>
                     </article>
-                </section>
+                    <article class="sistema-card sistema-projeto">
+                        <div class="sistema-projeto-visual" aria-hidden="true">📋</div>
+                        <h3 class="sistema-card__titulo">Cardápio digital</h3>
+                        <p class="sistema-card__texto">Cardápio web com pedidos pelo iFood, feito para a Sorveteria Chega Mais.</p>
+                        <ul class="sistema-tags" aria-label="Tecnologias">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </article>
+                </div>
             </div>
         </section>
+
+        <!-- Seção: Qualificações -->
+        <section class="hero-section sistema-qualificacoes" id="qualificacoes" aria-labelledby="qualificacoes-title">
+            <div class="sistema-sobre-inner">
+                <div class="sistema-projetos-cabecalho">
+                    <h2 id="qualificacoes-title" class="sistema-sobre-titulo">Qualificações</h2>
+                    <a class="sistema-btn sistema-btn--secundario" href="qualificacoes.html">Ver página de qualificações</a>
+                </div>
+                <div class="sistema-projetos-grade">
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Trajetória</h3>
+                        <p class="sistema-card__texto">Iniciei em 2019 no estoque e na logística, passei pelo atendimento ao cliente e atuei como líder de operações na C&amp;A Brasil (Nov/2024 – Nov/2025).</p>
+                    </article>
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Formação</h3>
+                        <p class="sistema-card__texto">Ensino médio em EJA a distância pela Escola Santa Rita (Set/2024 – Abr/2026).</p>
+                    </article>
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Certificados IFRS</h3>
+                        <p class="sistema-card__texto">Três cursos pelo Instituto Federal:</p>
+                        <ul class="sistema-tags" aria-label="Certificados">
+                            <li>JavaScript: Fundamentos para Web Interativo · 40h · Out/2026</li>
+                            <li>Administração Estratégica · 40h · Nov/2026</li>
+                            <li>Assistente Administrativo · 200h · Nov/2026</li>
+                        </ul>
+                    </article>
+                    <article class="sistema-card">
+                        <h3 class="sistema-card__titulo">Estudando agora</h3>
+                        <p class="sistema-card__texto">Node.js: Introdução ao Desenvolvimento de APIs Modernas (IFRS · 40h), em andamento.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Contato -->
+        <section class="hero-section sistema-contato" id="contato" aria-labelledby="contato-title">
+            <div class="sistema-sobre-inner">
+                <div class="sistema-contato-inner">
+                    <h2 id="contato-title" class="sistema-sobre-titulo">Contato</h2>
+                    <p class="sistema-sobre-texto">Vamos conversar sobre projetos, oportunidades ou apenas trocar ideias.</p>
+                    <div class="sistema-hero-botoes">
+                        <a class="sistema-btn sistema-btn--primario" href="https://www.linkedin.com/in/marllon-nascimento" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a class="sistema-btn sistema-btn--secundario" href="https://github.com/mxrllsant-commits" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="sistema-btn sistema-btn--secundario" href="https://www.instagram.com/mxrllsant" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <footer class="site-footer">
