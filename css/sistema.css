@@ -13,8 +13,10 @@
   --sistema-cinza-200: #e4e6ea;
   --sistema-cinza-400: #9ba0a8;
   --sistema-cinza-600: #44484f;
-  --sistema-borda: 1px solid #d9dbe0;
-  --sistema-borda-color: #d9dbe0;
+  --sistema-borda: 1px solid #c2c6cd;
+  --sistema-borda-color: #c2c6cd;
+  /* Acento discreto (remover apenas esta variável e as referências para desligar o azul) */
+  --sistema-destaque: #1e3a8a;
 
   /* Tipografia */
   --sistema-fonte: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -120,9 +122,11 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 
 /* Cabeçalho e texto dentro do cartão */
 .sistema-card__titulo {
-  font-weight: 600;
-  font-size: 1.1rem;
-  margin: 0 0 8px;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+  color: var(--sistema-texto);
+  margin: 0 0 10px;
 }
 
 .sistema-card__texto {
@@ -186,11 +190,14 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 }
 
 .sistema-hero-foto {
-  width: 100%;
-  max-width: 230px;
+  width: 190px;
+  height: auto;
   aspect-ratio: 520 / 696;
   object-fit: cover;
+  object-position: center 20%;
   border-radius: var(--sistema-raio);
+  border: var(--sistema-borda);
+  box-shadow: var(--sistema-sombra);
   justify-self: end;
 }
 
@@ -209,14 +216,47 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
    SOBRE
    ========================================= */
 
-/* Menu fixo: faixa alinhada à grade das seções (max-width 1100px, centralizada) */
+/* Menu fixo: mesmo contêiner do conteúdo — mesma largura máxima e margem interna das seções, sem respiro lateral próprio */
 .site-nav {
   max-width: 1100px;
   margin-inline: auto;
-  padding-inline: 0;
+  padding-inline: clamp(1rem, 4vw, 2rem);
   background: none;
   backdrop-filter: none;
   border-bottom: none;
+}
+
+/* Sem respiro lateral nas seções: o alinhamento vem do contêiner interno
+   (max-width 1100px + padding-inline), idêntico ao do cabeçalho */
+.sistema-hero,
+.sistema-sobre,
+.sistema-projetos,
+.sistema-qualificacoes,
+.sistema-contato {
+  padding-inline: 0;
+}
+
+/* Mobile: nav em duas linhas, mesmo respiro do contêiner interno */
+@media (max-width: 700px) {
+  .site-nav {
+    padding-block: 0.6rem;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+  }
+}
+
+/* Marca em Inter (sem serifada) e links mais escuros e legíveis */
+.site-nav-brand {
+  font-family: var(--sistema-fonte);
+  letter-spacing: 0;
+}
+
+.site-nav-links a {
+  font-family: var(--sistema-fonte);
+  color: var(--sistema-cinza-600);
+}
+
+.site-nav-links a:hover {
+  color: var(--sistema-destaque);
 }
 
 /* Barra de fundo continua de largura total atrás dos itens do menu */
@@ -272,6 +312,8 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 .sistema-sobre-grade {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-auto-rows: auto;
+  align-items: start;
   gap: 1rem;
 }
 
@@ -298,10 +340,12 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   gap: 1rem;
 }
 
-/* Qualificações: grade 2x2, sem cartão órfão */
+/* Qualificações: grade 2x2, altura natural, sem cartão órfão */
 .sistema-qualificacoes-grade {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  align-items: start;
   gap: 1rem;
 }
 
@@ -320,8 +364,31 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 
 .sistema-lista li {
   position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
   padding-left: 14px;
   font-size: 0.9rem;
+  color: var(--sistema-cinza-600);
+}
+
+.sistema-footer-topo {
+  color: var(--sistema-cinza-600);
+  text-decoration: none;
+}
+
+.sistema-footer-topo:hover {
+  opacity: 0.6;
+}
+
+.sistema-lista__nome {
+  min-width: 0;
+  flex: 1;
+}
+
+.sistema-lista__horas,
+.sistema-lista__data {
+  flex-shrink: 0;
   color: var(--sistema-cinza-600);
 }
 
@@ -337,7 +404,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background-color: var(--sistema-cinza-600);
+  background-color: var(--sistema-destaque);
 }
 
 .sistema-projeto {
@@ -368,7 +435,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 .sistema-projeto-link {
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--sistema-texto);
+  color: var(--sistema-destaque);
   text-decoration: none;
   width: fit-content;
 }
@@ -454,6 +521,6 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 }
 
 .site-footer .footer-link:hover {
-  color: var(--sistema-cinza-600);
+  color: var(--sistema-destaque);
   text-decoration: underline;
 }
