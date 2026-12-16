@@ -162,22 +162,26 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 }
 
 .sistema-hero-nome {
-  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 700;
   line-height: 1.1;
+  white-space: nowrap;
   margin: 0;
 }
 
+/* Subtítulo em destaque */
 .sistema-hero-cargo {
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--sistema-cinza-600);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--sistema-texto);
   margin: 0;
 }
 
+/* Frase de apoio menor e mais leve */
 .sistema-hero-frase {
-  font-size: 1.05rem;
-  color: var(--sistema-cinza-600);
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--sistema-cinza-400);
   margin: 0;
   max-width: 40ch;
 }
@@ -204,6 +208,10 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 @media (max-width: 720px) {
   .sistema-hero-inner {
     grid-template-columns: 1fr;
+  }
+
+  .sistema-hero-nome {
+    white-space: normal;
   }
 
   .sistema-hero-foto {
@@ -304,8 +312,9 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 
 .sistema-sobre-texto {
   color: var(--sistema-cinza-600);
-  font-size: 1.05rem;
-  max-width: 70ch;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 62ch;
   margin: 0;
 }
 
