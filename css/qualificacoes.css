@@ -83,6 +83,15 @@
   height: 100%;
 }
 
+/* Trajetória: cartões na altura natural do conteúdo, sem vazio embaixo */
+.qual-section:has(#sec-trajetoria) .qual-grid {
+  align-items: start;
+}
+
+.qual-section:has(#sec-trajetoria) .skill-card {
+  height: auto;
+}
+
 /* Seção com um único cartão (Formação): ocupa a largura toda da grade */
 .qual-grid .skill-card:only-child {
   grid-column: 1 / -1;
