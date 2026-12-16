@@ -20,18 +20,18 @@
 /* ---------- Seção ---------- */
 .proj-section {
   width: 100%;
-  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  margin-top: clamp(1.5rem, 3vw, 2rem);
 }
 
 .proj-section-title {
   font-family: 'Bodoni Moda SC', serif;
-  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
   font-weight: 500;
   line-height: 1.1;
   text-transform: uppercase;
   letter-spacing: 0.02em;
   color: var(--fg);
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.75rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--border);
 }
