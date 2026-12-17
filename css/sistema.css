@@ -410,6 +410,22 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   font-weight: 800;
   letter-spacing: -0.02em;
   margin: 0;
+  position: relative;
+}
+
+/* Mesma varredura do nome: camada clara revelada da esq. p/ dir. em 0.5s */
+.sistema-sobre-titulo::before {
+  content: attr(data-titulo);
+  position: absolute;
+  inset: 0;
+  color: var(--sistema-cinza-600);
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.5s ease;
+  pointer-events: none;
+}
+
+.sistema-sobre-titulo:hover::before {
+  clip-path: inset(0 0 0 0);
 }
 
 .sistema-sobre-texto {
