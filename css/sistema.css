@@ -194,7 +194,8 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 /* Hero */
 
 .sistema-hero {
-  padding-block: clamp(3rem, 8vh, 5rem);
+  padding-top: calc(var(--nav-h) + clamp(1.5rem, 4vh, 2.5rem));
+  padding-bottom: clamp(3rem, 8vh, 5rem);
 }
 
 .sistema-hero-inner {
@@ -211,7 +212,7 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
 .sistema-hero-texto {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 1.25rem;
   text-align: left;
 }
 
@@ -221,6 +222,33 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   line-height: 1.1;
   white-space: nowrap;
   margin: 0;
+  position: relative;
+}
+
+/* Nome mantém o grafite base em repouso */
+.sistema-hero-nome > span {
+  color: inherit;
+}
+
+/* Camada grafite claro, revelada da esq. p/ dir. no hover */
+.sistema-hero-nome::before {
+  content: attr(data-nome);
+  position: absolute;
+  inset: 0;
+  color: var(--sistema-cinza-600);
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.5s ease;
+  pointer-events: none;
+}
+
+/* Hover: varredura de 0.5s; ao sair o mouse, inverte e volta ao grafite */
+.sistema-hero-nome:hover::before {
+  clip-path: inset(0 0 0 0);
+}
+
+/* Barrinha azul antiga: removida */
+.sistema-hero-nome-barra {
+  display: none;
 }
 
 /* Subtítulo em destaque */
@@ -244,7 +272,6 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 0.5rem;
 }
 
 .sistema-hero-foto {
