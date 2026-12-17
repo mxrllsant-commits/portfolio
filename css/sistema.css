@@ -570,13 +570,117 @@ h1, h2, h3, h4, h5, h6, p, li, a, span, button, label, input, select, textarea {
   margin-inline: auto;
 }
 
-/* Botões do contato com largura igual */
-.sistema-contato-inner .sistema-hero-botoes {
+/* Redes sociais do contato: ícones redondos */
+.sistema-redes {
+  display: flex;
+  flex-direction: row;
   justify-content: center;
+  gap: 1.25rem;
 }
 
-.sistema-contato-inner .sistema-btn {
-  min-width: 140px;
+.sistema-rede {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--sistema-bg);
+  border: 1px solid var(--sistema-borda-color);
+  color: var(--sistema-texto);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sistema-rede svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Tooltip: nome da rede acima do círculo, na cor da marca */
+.sistema-rede::before {
+  content: attr(data-rede);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Serrilhado (pontinha) do balão */
+.sistema-rede::after {
+  content: "";
+  position: absolute;
+  bottom: calc(100% + 2px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  border: 5px solid transparent;
+  border-top-color: inherit;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Cores por rede */
+.sistema-rede--linkedin::before {
+  background-color: #0a66c2;
+}
+.sistema-rede--linkedin::after {
+  border-top-color: #0a66c2;
+}
+.sistema-rede--github::before {
+  background-color: #1f2328;
+}
+.sistema-rede--github::after {
+  border-top-color: #1f2328;
+}
+.sistema-rede--instagram::before {
+  background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+  border-top-color: transparent;
+}
+.sistema-rede--instagram::after {
+  border-top-color: #ee2a7b;
+}
+
+/* Hover: círculo na cor da rede, ícone branco */
+.sistema-rede--linkedin:hover {
+  background-color: #0a66c2;
+  color: #fff;
+  box-shadow: var(--sistema-sombra);
+}
+.sistema-rede--github:hover {
+  background-color: #1f2328;
+  color: #fff;
+  box-shadow: var(--sistema-sombra);
+}
+.sistema-rede--instagram:hover {
+  background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: var(--sistema-sombra);
+}
+
+/* Mostra o balão no hover ou foco */
+.sistema-rede:hover::before,
+.sistema-rede:focus-visible::before,
+.sistema-rede:hover::after,
+.sistema-rede:focus-visible::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.sistema-rede:focus-visible {
+  outline: 2px solid var(--sistema-cinza-600);
+  outline-offset: 2px;
 }
 
 /* Âncoras do menu de topo: compensa a altura da nav fixa */
